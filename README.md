@@ -1,5 +1,7 @@
 # XTC.js
 
+FORK TO ADD OPTIONAL READING DIRECTION OF LEFT TO WRITE FOR WESTERN COMICS
+
 **Read manga and comics on your reader.**
 
 <p align="center">
